@@ -1,0 +1,24 @@
+# HoYo Calendar
+
+> [HoYo Calendar](https://cal.trrw.cn/) 面向《原神》《崩坏：星穹铁道》和《绝区零》玩家，可用于浏览游戏活动、任务和角色生日，按条件生成 iCalendar 订阅链接。
+
+时间轴的视图偏好只保存在当前浏览器中。订阅链接通过查询参数指定筛选条件、事件展示方式和提醒，生成后需手动添加到日历客户端。
+
+## Agent Skills
+
+查询结构化数据时优先使用 Akasha Skill。通过公开只读接口筛选和分页，避免从客户端渲染的页面提取数据。回答时区分接口返回的事实与推断。
+
+- [Akasha Skills 安装说明](https://raw.githubusercontent.com/Trrrrw/Akasha/main/skills/README.md) — 安装完整的 Skill 并验证可用性
+- [Akasha Skill 源码](https://github.com/Trrrrw/Akasha/tree/main/skills/akasha) — 查询流程与参考资料
+
+## 数据接口
+
+- [Akasha 公开 API](https://akasha.trrw.cn/) — 游戏标识为 ys（原神）、sr（崩坏：星穹铁道）、zzz（绝区零）
+- [Scalar 文档](https://akasha.trrw.cn/scalar) — 浏览和试用公开接口
+- [OpenAPI 规范](https://akasha.trrw.cn/openapi.json) — 以当前部署的路径、参数和响应结构为准
+
+## 网站资料
+
+- [网站说明](https://github.com/Trrrrw/hoyo_calendar#readme) — 功能和使用说明
+- [前端源码](https://github.com/Trrrrw/hoyo_calendar) — HoYo Calendar
+- [后端源码](https://github.com/Trrrrw/Akasha) — Akasha
